@@ -5,7 +5,7 @@ terraform {
     organization = "khangvum"
 
     workspaces {
-      name = "homelab-iac"
+      name = "homelab"
     }
   }
 
